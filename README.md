@@ -1,8 +1,6 @@
 # 🚗 SmartRide - Dynamic Ride Sharing Platform
 
-**Contributor:** Debmalya Pan  
-**Branch:** `DebmalyaPan`  
-**Program:** Springboard Internship 2025 - September Batch 3
+**Contributor:** Malaravan
 
 ## 🌟 Project Overview
 
@@ -104,13 +102,7 @@ npm install
 # Start development server
 npm run dev
 ```
-**Frontend runs on:** `http://localhost:5173`
-
-## 👨‍💻 Developer Information
-
-**Developer:** Debmalya Pan  
-**Program:** Springboard Internship 2025  
-**Batch:** September Batch 3  
+**Frontend runs on:** `http://localhost:5173` 
 
 ### Technical Expertise Demonstrated
 - **Full-Stack Development** with modern technologies
